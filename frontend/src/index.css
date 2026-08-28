@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-slate-50 via-teal-50/30 to-indigo-50/40 min-h-screen text-slate-800;
+  }
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Glassmorphism card utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.glass-panel-dark {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(51, 65, 85, 0.6);
+}
+
+/* Breathing bubble visual effect */
+@keyframes breatheScale {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 20px rgba(20, 184, 166, 0.3);
+  }
+  30.7% { /* 4s in 13s cycle (Inhale) */
+    transform: scale(1.6);
+    box-shadow: 0 0 50px rgba(20, 184, 166, 0.7);
+  }
+  84.6% { /* 7s hold (Hold) */
+    transform: scale(1.6);
+    box-shadow: 0 0 60px rgba(99, 102, 241, 0.8);
+  }
+  100% { /* 8s exhale (Exhale) */
+    transform: scale(1);
+    box-shadow: 0 0 20px rgba(20, 184, 166, 0.3);
+  }
+}
+
+.animate-breathe-cycle {
+  animation: breatheScale 19s ease-in-out infinite;
+}

@@ -1,0 +1,23 @@
+import client from './client';
+
+export const authApi = {
+  login: async (credentials) => {
+    const response = await client.post('/auth/login', credentials);
+    return response.data;
+  },
+
+  register: async (userData) => {
+    const response = await client.post('/auth/signup', userData);
+    return response.data;
+  },
+
+  getProfile: async () => {
+    const response = await client.get('/auth/me');
+    return response.data;
+  },
+
+  updateProfile: async (data) => {
+    const response = await client.put('/auth/profile', data);
+    return response.data;
+  },
+};

@@ -1,0 +1,28 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Backend
+backend/target/
+backend/.env
+backend/.env.*
+backend/src/main/resources/application-local.properties
+
+# Python ML
+ml_service/__pycache__/
+ml_service/.venv/
+ml_service/venv/
+ml_service/.env
+ml_service/.env.*
+*.pyc
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
