@@ -20,7 +20,8 @@ public class CorsConfig {
             "http://localhost:5173",
             "http://127.0.0.1:5173",
             "http://localhost:3000",
-            "https://mental-health-stress-detection-6uk2ayxli-personal-7a3d.vercel.app"
+            "https://mental-health-stress-detection-6uk2ayxli-personal-7a3d.vercel.app",
+            "https://mental-health-stress-detection-nine.vercel.app"
         ));
         configuration.setAllowedMethods(Arrays.asList("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
         configuration.setAllowedHeaders(Arrays.asList("Authorization", "Content-Type", "X-Requested-With", "Accept", "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"));
